@@ -6,6 +6,8 @@ layout: about
 I am currently a grade 1 master student at ALGANT (Essen-Bordeaux), interested in arithmetic geometry, p-adic Hodge Theory and Langlands Program specifically. 
 <br/>
 
+email: qingyi.zhou@stud.uni-due.de
+
 # Experience
 B.S. USTC（2022~2026）
 
