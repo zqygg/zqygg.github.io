@@ -34,11 +34,26 @@ Local Langlands Correspondence Seminar, 2026 winter
 </p>
 
 <p>
+  <a href="{{ '/books/P-adic Hodge Theory Seminar 9.pdf' | relative_url }}" 
+     target="_blank" style="color: blue;">
+    P-adic Hodge Theory Seminar 9
+  </a>
+</p>
+
+<p>
   <a href="{{ '/books/local%20Langlands%20seminar%20program.pdf' | relative_url }}" 
      target="_blank" style="color: blue;">
     Local Langlands Seminar
   </a>
 </p>
+
+<p>
+  <a href="{{ '/books/Local Langlands Seminar 6.pdf' | relative_url }}" 
+     target="_blank" style="color: blue;">
+    Local Langlands Seminar 6
+  </a>
+</p>
+
 # Some useful links
 
 
