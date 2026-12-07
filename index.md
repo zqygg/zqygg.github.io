@@ -21,7 +21,7 @@ Summer research on derived algebraic geometry, HKUST, 2025 summer
 
 P-adic Hodge Theory Seminar, 2026 winter
 
-Local Langlands Correspondence Seminar, 2026 winter
+Local Langlands Seminar, 2026 winter
 <br/>
 
 # Materials
